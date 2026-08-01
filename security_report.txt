@@ -1,0 +1,35 @@
+Vulnerability 1: Hardcoded Credentials
+Problem:
+if username == "admin" and password == "admin123":
+
+Risk:
+Anyone who sees the code knows the username and password.
+Attackers can easily gain access.
+
+Vulnerability 2: Plain Text Password
+Problem:
+Password is stored and compared as plain text.
+
+Risk:
+If the code or database is leaked, passwords are exposed.
+
+Vulnerability 3: No Password Strength Check
+Problem:
+The program accepts any password.
+
+Risk:
+Weak passwords can be guessed easily.
+
+Vulnerability 4: Unlimited Login Attempts
+Problem:
+User can try unlimited times.
+
+Risk:
+Makes brute-force attacks possible.
+
+Vulnerability 5: No Logging
+Problem:
+Failed login attempts are not recorded.
+
+Risk:
+Suspicious activity cannot be tracked.
